@@ -1,6 +1,6 @@
 
 ***
-# Botted Terms of Service
+# Terms of Service
 
 "guild" meaning your Discord Server
 
@@ -10,7 +10,7 @@
 
 "community" meaning the People using the Bot and it's features.
 
-By using Botted or it's Services, you consent to these Terms and you are responsible for the Guild to follow these Terms.
+By using the Bot or it's Services, you consent to these Terms and you are responsible for the Guild to follow these Terms.
 
 1 Bad Behavior of Users
 You are NOT allowed to do the following things in any way:
@@ -25,7 +25,7 @@ You are not allowed to use the Bot in any way that is against the law of any cou
 Do not use the Bot or give it any offensive language, hatespeech and any other bad things as input.
 
 1.4 Abusive Behavior 
-Do not abuse Problems in the Bot to find personal data about the Bot, it's Owner or others and report it immediately by sending a Direct message to the Bot Owner @tinocopyright 
+Do not abuse Problems in the Bot to find personal data about the Bot, it's Owner or others and report it immediately by sending a Direct message to the Bot Owner @tinocopyright or contacting the email Tino-Bot@outlook.com
 
 
 2 Your Guild
