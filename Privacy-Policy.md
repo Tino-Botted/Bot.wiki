@@ -1,4 +1,4 @@
-# Botted Privacy Policy
+# Privacy Policy
 
 This Policy covers the Bot.
 
