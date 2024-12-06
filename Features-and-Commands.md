@@ -29,3 +29,33 @@ This Command is just like the timestamp command. The only difference is that it 
 **day, month, year** These are Optional and set the date you want it to be. If you don't enter anything it will automatically choose the current day, month or year.
 
 **hour, minute** These are Optional and the timestamp will be at 12am or 00:00 if you leave it empty. This Controls on which hour or minute it is.
+
+
+### /achievement
+Generate a minecraft achievement/advancement using this Command. It will give an image of an achievement as an embed over an API.
+> **block** decide the Block you want to have shown in the achievement. It will appear on the top left corner of the Image.
+> **title** choose what Title the Achievement should have. It will appear in yellow text on the top of the Image.
+> **text1** decide the Text you want to have shown on the achivement. In normal minecraft It's the Name of the Achievement.
+> **text2** If you need more space for the text, enter something here.
+
+### /boop
+Boop someone like in hypixel. It sends a message in the channel you're in saying "To <member>: Boop!". It uses emojis for the Boop! part and @ mentions the User you decided.
+> **member** The member you want to boop.  Choose someone and they will be pinged with thw other part of the message.
+
+### /calculate
+Calculate an equation. You can use + for addition, - for subtraction, * for multiplication and / for division and maybe some more I don't know about.
+> **equation** What to calculate. Enter the math problem here to get an answer with the result.
+
+### /mcskin
+Get the Minecraft Skin over a Username. The Command will send an Embedded link in the channel you executed the Command from. This is using an API
+> **username** Choose the Minecraft Player's Username.
+> **mode** Choose one of the available modes for the API to use. Modes are how the player is positioned and what part of the Skin should be shown.
+> **scale** The Scale of the Image of the Skin. It's defaulted to what the API has defaulted but I would recommend you using the scale 20 for an Image with a good resolution.
+
+### /random color 
+Chooses a random Random Color using hex and then displaying that Color as the Embed Color (the colored line on the left side).
+
+### /random number
+Choose a random number between 2 numbers.
+> **starting_number** The Number that decides the start of the range that decides the number.
+> **ending_number** The Number that decides the end of the range that chooses the Number.
