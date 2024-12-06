@@ -4,6 +4,12 @@ Here you will find the Bot's Commands and Features in a List with an Explanation
 ## Table of Content
 * [/timestamp](https://github.com/Tino-Botted/Bot/wiki/Features-and-Commands#timestamp)
 * [/datestamp](https://github.com/Tino-Botted/Bot/wiki/Features-and-Commands#datestamp)
+* [/achivement](https://github.com/Tino-Botted/Bot/wiki/Features-and-Commands#achivement)
+* [/boop](https://github.com/Tino-Botted/Bot/wiki/Features-and-Commands#boop)
+* [/calculate](https://github.com/Tino-Botted/Bot/wiki/Features-and-Commands#calculate)
+* [/mcskin](https://github.com/Tino-Botted/Bot/wiki/Features-and-Commands#mcskin)
+* [/random color](https://github.com/Tino-Botted/Bot/wiki/Features-and-Commands#random-color)
+* [/random number](https://github.com/Tino-Botted/Bot/wiki/Features-and-Commands#random-number)
 
 ### /timestamp
 With this Command, you can create a Discord Timestamp using the Bot, so there's no need to visit external websites. A Discord Timestamp can show how long is left until that event and updates the time remaining of how much time is actually remaining. It automatically adjusts to the Time Zone you have while for someone in a different Time Zone it also is changed for them.
